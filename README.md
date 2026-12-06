@@ -2,7 +2,7 @@
 
 **Module :** Deep Learning   
 **Étudiant :** KHALLOUK Aymane.
-**Encadrant :** Prof. Tarik Fissaa  
+ **Encadrant :** Prof. Tarik Fissaa  
 **École :** INPT — Institut National des Postes et Télécommunications  
 **Année :** 2025–2026
 
