@@ -1,7 +1,8 @@
 # Projet  — Data Poisoning Attacks on ML-based IDS
 
 **Module :** Deep Learning   
-**Étudiant :** KHALLOUK Aymane 
+**Étudiant :** KHALLOUK Aymane.
+
 **Encadrant :** Prof. Tarik Fissaa  
 **École :** INPT — Institut National des Postes et Télécommunications  
 **Année :** 2025–2026
