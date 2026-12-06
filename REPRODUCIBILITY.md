@@ -1,7 +1,7 @@
 # Fichier de Reproductibilité
 
 **Projet  — Data Poisoning Attacks on ML-based IDS**  
-**KHALLOUK Aymane & HAMDAOUA Ahmed — INPT ICCN INE2 — 2025–2026**
+**KHALLOUK Aymane  — INPT ICCN INE2 — 2025–2026**
 
 ---
 
