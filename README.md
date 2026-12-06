@@ -27,7 +27,7 @@ Trois attaques de niveaux de capacité croissants sont implémentées et évalu�
 
 ```
 .
-├── deep_learning.ipynb      # Notebook principal (toutes les expériences)
+├── DATA_POISONING_PROJECT.py  # code principal (toutes les expériences)
 ├── README.md                # Ce fichier
 ├── REPRODUCIBILITY.md       # Commandes et dépendances pour reproduire les résultats
 └── deep_learning_report.pdf     # Rapport PDF (soumis séparément en PDF)
